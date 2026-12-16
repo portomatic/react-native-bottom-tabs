@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   ios:
-    runs-on: macos-26
+    runs-on: macarm-xcode-27
     timeout-minutes: 45
     env:
       APP: apps/example/ios/build/e2e/Build/Products/Release-iphonesimulator/ReactTestApp.app
